@@ -1,6 +1,16 @@
+## REACT INSTALL
+```
+npm create vite@latest mijn-react-test -- --template react
+```
 
-![image](https://github.com/user-attachments/assets/287dcb0b-35d2-4cf9-9e62-bbae0ac39d43)
+```
+npm install
+```
+```
+npm run dev
+```
 
+## EERSTE TEST
 ```
 import { useState } from 'react'
 import './App.css'
@@ -24,3 +34,4 @@ return (
 
 export default App
 ```
+![image](https://github.com/user-attachments/assets/287dcb0b-35d2-4cf9-9e62-bbae0ac39d43)
